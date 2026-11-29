@@ -1,33 +1,26 @@
 <div align="center">
 
-# Bharatinex Technologies Private Limited
+<!-- Futuristic Dark Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0A192F,100:0284C7&height=210&section=header&text=BHARATINEX&fontSize=54&fontColor=00F0FF&fontAlignY=38&desc=ENGINEERING%20WHAT%27S%20NEXT.%20%7C%20SAAS%20%E2%80%A2%20MOBILE%20%E2%80%A2%20CLOUD%20%E2%80%A2%20AI&descSize=15&descAlignY=60&descColor=E2E8F0&animation=fadeIn" width="100%" alt="Bharatinex Technologies Private Limited" />
 
-**Engineering scalable SaaS platforms, mobile applications, and automated cloud workflows.**
+<br/>
 
-[![Website](https://img.shields.io/badge/Website-bharatinex.com-0A0E17?style=flat-square&logo=googlechrome&logoColor=white)](https://bharatinex.com)
-[![Contact](https://img.shields.io/badge/Contact-contact%40bharatinex.com-0A0E17?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@bharatinex.com)
+[![Website](https://img.shields.io/badge/WEBSITE-BHARATINEX.COM-0A0E17?style=for-the-badge&logo=googlechrome&logoColor=00F0FF)](https://bharatinex.com)
+[![Contact](https://img.shields.io/badge/INQUIRIES-CONTACT%40BHARATINEX.COM-0A0E17?style=for-the-badge&logo=gmail&logoColor=00F0FF)](mailto:contact@bharatinex.com)
+[![Support](https://img.shields.io/badge/SUPPORT-SUPPORT%40BHARATINEX.COM-0A0E17?style=for-the-badge&logo=protonmail&logoColor=00F0FF)](mailto:support@bharatinex.com)
+[![Status](https://img.shields.io/badge/SYSTEMS-OPERATIONAL-0A0E17?style=for-the-badge&logo=statuspage&logoColor=10B981)](https://bharatinex.com)
 
 </div>
 
 ---
 
-### About Us
+### `// 01. MISSION & IDENTITY`
 
-**Bharatinex Technologies Private Limited** builds modern software products, custom web and Android applications, and cloud-native automation utilities designed for reliability and speed.
+**Bharatinex Technologies Private Limited** is a next-generation software engineering and digital product company building intelligent systems, scalable SaaS platforms, and resilient cloud foundations that move businesses forward.
 
-### What We Build
+We bridge deep infrastructure engineering with sleek, user-centric product design—transforming complex operational workflows into fast, automated, and reliable software ecosystems.
 
-- **SaaS & Digital Products:** Consumer and business-facing web and mobile applications built for seamless daily workflows.
-- **Mobile Engineering:** Native Android applications engineered with Kotlin, Firebase, and secure payment integrations.
-- **Cloud & DevOps Infrastructure:** Automated CI/CD pipelines, containerized microservices, and resilient cloud deployments on AWS.
-- **Custom Software Solutions:** End-to-end architecture, API integrations, and process automation tailored for growing businesses.
-
-### Core Stack
-
-`Kotlin` · `Android` · `Python` · `Java` · `Docker` · `Kubernetes` · `AWS` · `Terraform` · `GitHub Actions` · `Firebase`
-
----
-
-<div align="center">
-  <sub>© 2026 Bharatinex Technologies Private Limited · <a href="https://bharatinex.com">bharatinex.com</a></sub>
-</div>
+```text
+> ARCHITECTURE  : Cloud-Native • API-First • Event-Driven
+> FOCUS AREAS   : Consumer & B2B SaaS • Android Ecosystems • DevOps Automation
+> HEADQUARTERS  : Maharashtra, India  |  WEB: [https://bharatinex.com](https://bharatinex.com)
